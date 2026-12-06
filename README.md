@@ -336,7 +336,7 @@
           <a href="https://github.com/ifilot/gameboy-cartridge-reader">gameboy-cartridge-reader</a><br>
           <small style="color: gray;"><i>Gameboy Cartridge Reader based on the Atmega 32u4</i></small>
       </td>
-      <td>C, C++</td>
+      <td>C, Python</td>
       <td align="center"><img src="https://github.com/primer/octicons/blob/main/icons/star-16.svg" width="16" /> 5
       </td>
       <td align="center"><img src="https://github.com/primer/octicons/blob/main/icons/issue-opened-16.svg" width="16" /> 0
