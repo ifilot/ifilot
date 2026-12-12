@@ -337,7 +337,7 @@
           <small style="color: gray;"><i>Gameboy Cartridge Reader based on the Atmega 32u4</i></small>
       </td>
       <td>C, Python</td>
-      <td align="center"><img src="https://github.com/primer/octicons/blob/main/icons/star-16.svg" width="16" /> 5
+      <td align="center"><img src="https://github.com/primer/octicons/blob/main/icons/star-16.svg" width="16" /> 6
       </td>
       <td align="center"><img src="https://github.com/primer/octicons/blob/main/icons/issue-opened-16.svg" width="16" /> 0
       </td>
